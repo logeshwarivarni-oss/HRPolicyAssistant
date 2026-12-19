@@ -56,17 +56,29 @@ If Agent 2 identifies corrections, Agent 1 revises the answer. The system allows
 
 ## Installation and Execution
 
-Install the required packages:
+### 1. Install Required Packages
 
 ```bash
 pip install chromadb sentence-transformers groq pypdf python-dotenv
 ```
 
-Add the Groq API key securely using an environment variable or Google Colab Secrets.
+### 2. Configure Groq API Key
+
+Create a `.env` file in the project folder and add your Groq API key:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+```
+
+Never upload the `.env` file to GitHub. Keep your API key private.
+
+For Google Colab, store the API key in Colab Secrets with the name `GROQ_API_KEY`.
+
+### 3. Add the HR Policy PDF
 
 Place `policy_5pages.pdf` in the project folder.
 
-Run the application:
+### 4. Run the Application
 
 ```bash
 python main.py
